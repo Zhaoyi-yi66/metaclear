@@ -15,5 +15,6 @@ test('记住上次选择的导出设置',()=>{
 });
 
 test('无效或冲突设置会回到有效范围',()=>{
- assert.deepEqual(normalizePreferences({limit:'bad',format:'gif',quality:200,anonymous:true,overwrite:true}),{limit:'500000',format:'original',quality:100,anonymous:false,overwrite:true});
+ assert.deepEqual(normalizePreferences({limit:'bad',format:'gif',quality:200,anonymous:true,overwrite:true}),{limit:'300000',format:'original',quality:100,anonymous:false,overwrite:true});
 });
+
