@@ -30,6 +30,8 @@ test('同名输出不会在压缩包中相互覆盖',()=>{
 
 test('压缩档位标签清晰',()=>{
  assert.equal(limitLabel(200000),'200 KB');
+ assert.equal(limitLabel(300000),'300 KB');
  assert.equal(limitLabel(500000),'500 KB');
  assert.equal(limitLabel(1000000),'1 MB');
 });
+
